@@ -1,0 +1,17 @@
+ROTEIRO DE APRESENTAÇÃO — CENAFLIX, ATIVIDADE 2
+
+1. Abra o JAR pelo iniciador e cadastre um filme com data válida.
+2. Entre no menu Filmes e abra a consulta.
+3. Digite dra em Categoria. Mostre a JTable sendo filtrada sem clicar em Pesquisar.
+4. Combine o filtro com uma parte do nome e, depois, limpe os filtros.
+5. Ordene a tabela pelo cabeçalho e selecione um filme.
+6. Edite o filme, preserve seu ID e salve. Mostre o resultado atualizado.
+7. Abra a exclusão, confira nome e ID e use Cancelar para demonstrar a confirmação.
+   Em uma base de demonstração, a exclusão pode ser concluída e conferida na lista.
+8. Abra documentacao/javadoc/index.html e localize FilmeDAO: cadastrar, listar,
+   atualizar e excluir. Mostre os parâmetros, retornos e exceções documentados.
+9. No NetBeans, mostre o projeto Maven e a ação Generate Javadoc.
+10. Apresente os logs dos dois JDKs e os casos de integração CRUD.
+
+O catálogo é um protótipo desktop local. O MySQL deve estar ligado, a base deve
+estar instalada e db.properties deve corresponder ao ambiente de execução.

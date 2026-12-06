@@ -1,0 +1,12 @@
+-encoding UTF-8
+-charset UTF-8
+-docencoding UTF-8
+-Xdoclint:all
+-Werror
+-notimestamp
+--release 17
+-d ../documentacao/javadoc
+-windowtitle "Cenaflix - Atividade 2"
+-doctitle "Cenaflix - CRUD de filmes"
+-sourcepath src/main/java
+-subpackages br.com.cenaflix

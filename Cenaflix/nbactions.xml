@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+  <action>
+    <actionName>javadoc</actionName>
+    <goals><goal>org.codehaus.mojo:exec-maven-plugin:3.5.0:exec</goal></goals>
+    <properties>
+      <exec.executable>${java.home}/bin/javadoc</exec.executable>
+      <exec.args>@javadoc.options</exec.args>
+    </properties>
+  </action>
+</actions>

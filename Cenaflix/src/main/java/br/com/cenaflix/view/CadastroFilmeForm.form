@@ -1,0 +1,230 @@
+<Form version="1.5" maxVersion="1.9" type="org.netbeans.modules.form.forminfo.JFrameFormInfo">
+  <Properties>
+    <Property name="defaultCloseOperation" type="int" value="3" />
+    <Property name="title" type="java.lang.String" value="Cenaflix - Cadastro de filme" />
+    <Property name="minimumSize" type="java.awt.Dimension" editor="org.netbeans.beaninfo.editors.DimensionEditor">
+      <Dimension value="[900, 640]" />
+    </Property>
+  </Properties>
+  <SyntheticProperties>
+    <SyntheticProperty name="formSizePolicy" type="int" value="1" />
+    <SyntheticProperty name="generateCenter" type="boolean" value="false" />
+  </SyntheticProperties>
+  <AuxValues>
+    <AuxValue name="FormSettings_autoResourcing" type="java.lang.Integer" value="0" />
+    <AuxValue name="FormSettings_autoSetComponentName" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_generateFQN" type="java.lang.Boolean" value="true" />
+    <AuxValue name="FormSettings_variablesLocal" type="java.lang.Boolean" value="false" />
+    <AuxValue name="FormSettings_variablesModifier" type="java.lang.Integer" value="2" />
+  </AuxValues>
+  <Layout>
+    <DimensionLayout dim="0">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace min="-2" pref="28" max="-2" attributes="0" />
+          <Group type="103" groupAlignment="2" attributes="0">
+            <Component id="lblMarca" min="-2" max="-2" attributes="0" pref="290" />
+            <Component id="lblTitulo" min="-2" max="-2" attributes="0" />
+            <Group type="102" attributes="0">
+              <Group type="103" groupAlignment="1" attributes="0">
+                <Component id="lblNome" min="-2" max="-2" attributes="0" />
+                <Component id="lblData" min="-2" max="-2" attributes="0" />
+                <Component id="lblCategoria" min="-2" max="-2" attributes="0" />
+              </Group>
+              <EmptySpace min="-2" pref="20" max="-2" attributes="0" />
+              <Group type="103" groupAlignment="0" attributes="0">
+                <Component id="txtNome" min="320" max="32767" attributes="0" pref="560" />
+                <Component id="txtData" min="320" max="32767" attributes="0" pref="560" />
+                <Component id="txtCategoria" min="320" max="32767" attributes="0" pref="560" />
+              </Group>
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="btnSalvar" min="-2" max="-2" attributes="0" pref="220" />
+              <EmptySpace min="-2" pref="48" max="-2" attributes="0" />
+              <Component id="btnLimpar" min="-2" max="-2" attributes="0" pref="170" />
+            </Group>
+            <Group type="102" attributes="0">
+              <Component id="lblId" min="-2" max="-2" attributes="0" />
+              <EmptySpace min="-2" pref="8" max="-2" attributes="0" />
+              <Component id="txtId" min="-2" max="-2" attributes="0" pref="84" />
+              <EmptySpace min="-2" pref="18" max="-2" attributes="0" />
+              <Component id="lblStatus" min="0" max="32767" attributes="0" />
+            </Group>
+          </Group>
+          <EmptySpace min="-2" pref="28" max="-2" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+    <DimensionLayout dim="1">
+      <Group type="103" groupAlignment="0" attributes="0">
+        <Group type="102" attributes="0">
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0" />
+          <Component id="lblMarca" min="-2" max="-2" attributes="0" pref="72" />
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0" />
+          <Component id="lblTitulo" min="-2" max="-2" attributes="0" pref="40" />
+          <EmptySpace min="-2" pref="24" max="-2" attributes="0" />
+          <Group type="103" groupAlignment="3" attributes="0">
+            <Component id="lblNome" min="-2" max="-2" attributes="0" />
+            <Component id="txtNome" min="-2" max="-2" attributes="0" pref="48" />
+          </Group>
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0" />
+          <Group type="103" groupAlignment="3" attributes="0">
+            <Component id="lblData" min="-2" max="-2" attributes="0" />
+            <Component id="txtData" min="-2" max="-2" attributes="0" pref="48" />
+          </Group>
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0" />
+          <Group type="103" groupAlignment="3" attributes="0">
+            <Component id="lblCategoria" min="-2" max="-2" attributes="0" />
+            <Component id="txtCategoria" min="-2" max="-2" attributes="0" pref="48" />
+          </Group>
+          <EmptySpace min="-2" pref="24" max="-2" attributes="0" />
+          <Group type="103" groupAlignment="3" attributes="0">
+            <Component id="btnSalvar" min="-2" max="-2" attributes="0" pref="52" />
+            <Component id="btnLimpar" min="-2" max="-2" attributes="0" pref="52" />
+          </Group>
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0" />
+          <Group type="103" groupAlignment="3" attributes="0">
+            <Component id="lblId" min="-2" max="-2" attributes="0" />
+            <Component id="txtId" min="-2" max="-2" attributes="0" pref="26" />
+            <Component id="lblStatus" min="-2" max="-2" attributes="0" />
+          </Group>
+          <EmptySpace min="-2" pref="16" max="-2" attributes="0" />
+        </Group>
+      </Group>
+    </DimensionLayout>
+  </Layout>
+  <SubComponents>
+    <Component class="javax.swing.JLabel" name="lblMarca">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="52" style="0" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="CENAFLIX" />
+        <Property name="opaque" type="boolean" value="true" />
+        <Property name="horizontalAlignment" type="int" value="0" />
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="d8" green="d8" red="d8" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblTitulo">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="29" style="0" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="&lt;html&gt;&lt;u&gt;CADASTRO DE FILME&lt;/u&gt;&lt;/html&gt;" />
+        <Property name="horizontalAlignment" type="int" value="0" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblNome">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="21" style="0" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="Nome do Filme:" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtNome">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="21" style="0" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="d8" green="d8" red="d8" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblData">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="21" style="0" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="Data de Lançamento:" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JFormattedTextField" name="txtData">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="21" style="0" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="d8" green="d8" red="d8" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblCategoria">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="21" style="0" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="Categoria:" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtCategoria">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="21" style="0" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="d8" green="d8" red="d8" type="rgb" />
+        </Property>
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnSalvar">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="27" style="0" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="Cadastrar" />
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="d8" green="d8" red="d8" type="rgb" />
+        </Property>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnSalvarActionPerformed" />
+      </Events>
+    </Component>
+    <Component class="javax.swing.JButton" name="btnLimpar">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="27" style="0" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="Limpar" />
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="d8" green="d8" red="d8" type="rgb" />
+        </Property>
+      </Properties>
+      <Events>
+        <EventHandler event="actionPerformed" listener="java.awt.event.ActionListener" parameters="java.awt.event.ActionEvent" handler="btnLimparActionPerformed" />
+      </Events>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblId">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="12" style="0" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="Identificação (ID):" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JTextField" name="txtId">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="13" style="0" />
+        </Property>
+        <Property name="background" type="java.awt.Color" editor="org.netbeans.beaninfo.editors.ColorEditor">
+          <Color blue="d8" green="d8" red="d8" type="rgb" />
+        </Property>
+        <Property name="editable" type="boolean" value="false" />
+        <Property name="horizontalAlignment" type="int" value="0" />
+      </Properties>
+    </Component>
+    <Component class="javax.swing.JLabel" name="lblStatus">
+      <Properties>
+        <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
+          <Font name="Segoe UI" size="12" style="0" />
+        </Property>
+        <Property name="text" type="java.lang.String" value="O ID será gerado pelo banco de dados." />
+      </Properties>
+    </Component>
+  </SubComponents>
+</Form>

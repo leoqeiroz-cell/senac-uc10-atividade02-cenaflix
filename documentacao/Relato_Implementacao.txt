@@ -1,0 +1,42 @@
+CENAFLIX — ATIVIDADE 2
+Continuidade do cadastro de filmes
+
+O objetivo desta etapa foi completar a manutenção dos filmes cadastrados,
+permitindo consultar, corrigir e excluir registros sem recorrer diretamente
+ao banco de dados. A solução conserva a estrutura disponibilizada no material
+complementar: ID automático, nome, datalancamento e categoria.
+
+A consulta utiliza uma JTable com quatro colunas. Nome e categoria podem ser
+filtrados por trechos, em conjunto. Para tornar a busca por categoria dinâmica,
+um DocumentListener observa a digitação e reinicia um temporizador de 350 ms.
+A espera reduz consultas intermediárias enquanto a pessoa ainda está escrevendo.
+Cada busca recebe uma versão; uma resposta anterior não substitui uma busca
+mais recente. SwingWorker mantém o acesso ao banco fora da thread da interface.
+
+A edição começa pela seleção de um filme na tabela. Uma janela específica
+apresenta seus dados e conserva o ID em um campo não editável. Os valores passam
+pela mesma validação usada no cadastro. O banco só confirma a atualização quando
+o registro continua correspondendo à cópia consultada. Essa comparação evita
+sobrescrever silenciosamente uma alteração realizada por outro acesso.
+
+A exclusão também parte da linha selecionada. Antes de remover, a aplicação
+apresenta o ID e o nome e oferece Cancelar como escolha inicial. O comando SQL
+é restrito ao registro escolhido e verifica a quantidade de linhas afetadas.
+O modelo da tabela converte a posição visual para a posição dos dados, mantendo
+a seleção correta mesmo quando a pessoa ordena as colunas.
+
+As responsabilidades foram distribuídas entre o modelo Filme, a configuração
+Conexao, o acesso FilmeDAO e as janelas Swing. MensagensSql orienta a pessoa em
+falhas de conexão, instalação, permissões e valores inválidos. ExportadorCsv
+mantém a funcionalidade de exportação introduzida na etapa anterior.
+
+O Javadoc detalha as classes, os parâmetros, os retornos e as exceções das APIs.
+O projeto inclui a ação Generate Javadoc do NetBeans e os arquivos HTML gerados.
+O protótipo executável é um JAR com o driver JDBC incluído. Seu funcionamento
+depende de Java 17 ou superior e de um servidor MySQL configurado externamente.
+
+A validação utilizou os JDKs 17 e 21, com compilação rigorosa e testes em bases
+separadas. Em cada versão, 27 verificações locais e 26 verificações CRUD foram
+aprovadas. A integração confirmou a persistência, os filtros, a preservação de
+outros registros e a recusa de operações sobre dados desatualizados ou removidos.
+Os logs e as capturas reunidos na entrega permitem conferir esses resultados.

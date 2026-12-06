@@ -1,0 +1,33 @@
+name: Compilacao e verificacoes
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        java: ['17', '21']
+    defaults:
+      run:
+        working-directory: Cenaflix
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: ${{ matrix.java }}
+          cache: maven
+      - name: Compilar com verificacao rigorosa
+        run: mvn --batch-mode --no-transfer-progress clean package
+      - name: Validacao, CSV e serializacao
+        run: |
+          for teste in VerificacaoCadastro VerificacaoMelhorias VerificacaoSerializacao; do
+            java -Dfile.encoding=UTF-8 -cp "target/test-classes:target/cenaflix-2.0.0.jar" "br.com.cenaflix.$teste"
+          done
+      - name: Gerar Javadoc
+        run: javadoc @javadoc.options
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cenaflix-atividade02-jdk${{ matrix.java }}
+          path: Cenaflix/target/cenaflix-2.0.0.jar

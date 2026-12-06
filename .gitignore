@@ -1,0 +1,14 @@
+**/target/
+**/db.properties
+**/db.*.local.properties
+**/db-*.properties
+**/nbproject/private/
+*.class
+*.log
+*.zip
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

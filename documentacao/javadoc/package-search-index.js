@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"br.com.cenaflix"},{"l":"br.com.cenaflix.config"},{"l":"br.com.cenaflix.dao"},{"l":"br.com.cenaflix.model"},{"l":"br.com.cenaflix.util"},{"l":"br.com.cenaflix.view"}];updateSearchResults();

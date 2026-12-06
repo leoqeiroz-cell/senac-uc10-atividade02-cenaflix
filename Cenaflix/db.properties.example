@@ -1,0 +1,5 @@
+# Configuracao para uma instalacao MySQL local comum.
+# Ajuste porta, usuario e senha conforme o seu ambiente antes de executar.
+db.url=jdbc:mysql://127.0.0.1:3306/ATIVIDADE1?connectionTimeZone=LOCAL
+db.user=cenaflix
+db.password=
